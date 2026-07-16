@@ -30,3 +30,28 @@ Random Forest Regression, deployed as a Flask web application for real-time pred
 *(See chart images in this repository for visual results)*
 
 ##  Project Structure
+├── app.py                          # Flask application
+├── earthquake_model.pkl            # Trained Random Forest model
+├── earthquake_label_encoders.pkl   # Encoders for categorical features
+├── earthquake_feature_columns.pkl  # Feature column reference
+├── earthquake_inference.py         # Prediction logic
+├── static/                         # CSS/JS assets
+├── templates/                      # HTML templates
+└── chart*.png                      # Result visualizations
+
+##  Tools & Technologies
+Python, Scikit-learn, Flask, MySQL, Pandas, HTML/CSS
+
+##  How to Run
+1. Clone this repository
+2. Install dependencies: `pip install flask scikit-learn pandas`
+3. Run: `python app.py`
+4. Open the local server link in your browser
+
+##  Team
+Developed with Muhammad Talha, supervised by Dr. Bilal Ahmad
+DBMS Course Project — Computer Engineering, UET Lahore (Faisalabad Campus)
+
+##  Author
+**Daniyal Nawaz**
+[LinkedIn](https://linkedin.com/in/daniyal-nawaz-8a5b80410) | [GitHub](https://github.com/2025bscpe144-eng)
